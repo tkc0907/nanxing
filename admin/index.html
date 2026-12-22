@@ -10,7 +10,7 @@
 <body>
 <iframe id="app" title="湳興里里長管理"></iframe>
 <script>
-var base = 'https://script.google.com/macros/s/AKfycbzXWXh1VsOZ8WMswpwR8LSKIe5zPyymDxHZLQfM7yQ6BwNSuBCmgnB_Z_vjOdpZVCTQxA/exec?app=admin';
+var base = 'https://script.google.com/macros/s/AKfycbzXWXh1Vs0Z8WMswpwR8LSKIe5zPyymDxHZLQfM7yQ6BwNSuBCmgnB_Z_vjOdpZVCTQxA/exec?app=admin';
 var reply = new URLSearchParams(location.search).get('reply');
 var url = base;
 if (reply && /^[A-Za-z0-9_-]+$/.test(reply)) { url += '&reply=' + encodeURIComponent(reply); }
