@@ -37,6 +37,6 @@
 <p>資料載入中，請稍候…</p>
 </main>
 <iframe id="appFrame" src="https://script.google.com/macros/s/AKfycbznpxT8WXrUvy8pdZKdhdPY4AQrbjosB1QGDrCzC2wkSJ7sz-x4y04SOXauJvg41NhO8w/exec" title="湳興里里民資訊站" allow="camera; microphone; geolocation; clipboard-write" allowfullscreen></iframe>
-<script>(function(){var go=new URLSearchParams(window.location.search).get('go');if(go==='report'||go==='news'||go==='query'){document.getElementById('appFrame').src+='?go='+go;}})();</script>
+<script>(function(){var q=new URLSearchParams(window.location.search);var go=q.get('go');if(go==='report'||go==='news'||go==='query'||go==='activity'){document.getElementById('appFrame').src+='?go='+go+(q.get('id')?'&id='+encodeURIComponent(q.get('id')):'');}})();</script>
 </body>
 </html>
